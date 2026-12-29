@@ -31,6 +31,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/HiteshCreates21/LEETCODE/tree/master/0001-two-sum) |
+| [0053-maximum-subarray](https://github.com/HiteshCreates21/LEETCODE/tree/master/0053-maximum-subarray) |
 | [0136-single-number](https://github.com/HiteshCreates21/LEETCODE/tree/master/0136-single-number) |
 | [1800-maximum-ascending-subarray-sum](https://github.com/HiteshCreates21/LEETCODE/tree/master/1800-maximum-ascending-subarray-sum) |
 | [2996-smallest-missing-integer-greater-than-sequential-prefix-sum](https://github.com/HiteshCreates21/LEETCODE/tree/master/2996-smallest-missing-integer-greater-than-sequential-prefix-sum) |
@@ -50,4 +51,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0136-single-number](https://github.com/HiteshCreates21/LEETCODE/tree/master/0136-single-number) |
+## Divide and Conquer
+|  |
+| ------- |
+| [0053-maximum-subarray](https://github.com/HiteshCreates21/LEETCODE/tree/master/0053-maximum-subarray) |
+## Dynamic Programming
+|  |
+| ------- |
+| [0053-maximum-subarray](https://github.com/HiteshCreates21/LEETCODE/tree/master/0053-maximum-subarray) |
 <!---LeetCode Topics End-->
