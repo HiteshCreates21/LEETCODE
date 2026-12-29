@@ -31,6 +31,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/HiteshCreates21/LEETCODE/tree/master/0001-two-sum) |
+| [0136-single-number](https://github.com/HiteshCreates21/LEETCODE/tree/master/0136-single-number) |
 | [2996-smallest-missing-integer-greater-than-sequential-prefix-sum](https://github.com/HiteshCreates21/LEETCODE/tree/master/2996-smallest-missing-integer-greater-than-sequential-prefix-sum) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/HiteshCreates21/LEETCODE/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
 ## Hash Table
@@ -44,4 +45,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [2996-smallest-missing-integer-greater-than-sequential-prefix-sum](https://github.com/HiteshCreates21/LEETCODE/tree/master/2996-smallest-missing-integer-greater-than-sequential-prefix-sum) |
 | [3536-maximum-product-of-two-digits](https://github.com/HiteshCreates21/LEETCODE/tree/master/3536-maximum-product-of-two-digits) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0136-single-number](https://github.com/HiteshCreates21/LEETCODE/tree/master/0136-single-number) |
 <!---LeetCode Topics End-->
