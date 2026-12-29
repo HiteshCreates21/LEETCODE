@@ -32,6 +32,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0001-two-sum](https://github.com/HiteshCreates21/LEETCODE/tree/master/0001-two-sum) |
 | [0136-single-number](https://github.com/HiteshCreates21/LEETCODE/tree/master/0136-single-number) |
+| [1800-maximum-ascending-subarray-sum](https://github.com/HiteshCreates21/LEETCODE/tree/master/1800-maximum-ascending-subarray-sum) |
 | [2996-smallest-missing-integer-greater-than-sequential-prefix-sum](https://github.com/HiteshCreates21/LEETCODE/tree/master/2996-smallest-missing-integer-greater-than-sequential-prefix-sum) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/HiteshCreates21/LEETCODE/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
 ## Hash Table
